@@ -1,5 +1,6 @@
 package Mastery;
 
+//Class handles numbers and calculations
 public class AdditionProblem {
 
 	//Declare variables for the 2 randomly generated numbers and the calculated answer
