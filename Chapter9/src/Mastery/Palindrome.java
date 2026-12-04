@@ -30,7 +30,7 @@ public class Palindrome {
 		}
 
 	}
-(for i , i--)
+
 }
 
 /*
