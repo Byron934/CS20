@@ -1,6 +1,6 @@
 /*
 
-Program: CountConsonants.Java          Last Date of this Revision: December 3, 2026
+Program: CountConsonants.Java          Last Date of this Revision: December 10, 2026
 
 Purpose: Create a CountConsonants application that prompts the user for a string and 
 then displays the number of consonants in the string.
@@ -59,10 +59,10 @@ public class CountConsonants {
 			boolean isVowel = false;
 			
 			//Compares letter to each vowel in the array
-			for (int j = 0; j < vowels.length; j++)
+			for (int i1 = 0; i1 < vowels.length; i1++)
 			{
 				//Determine if the letter is a vowel
-				if(letter == vowels[j])
+				if(letter == vowels[i1])
 				{
 					//If yes, changes boolean to true
 					isVowel = true;
